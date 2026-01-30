@@ -21,4 +21,10 @@ section{
     gap: 16px;
 }
 
+h1, h2, h3{
+    font-family: "JetBrains Mono", "Times New Roman", Times, serif;
+}
 
+body{
+    font-family: "inter", "Times New Roman", Times, serif;
+}
