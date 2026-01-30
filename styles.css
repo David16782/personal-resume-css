@@ -19,12 +19,21 @@ header p{
     font-family: "inter", "Times New Roman", Times, serif;
 }
 
+.contact-info {
+    font-family: "inter", "Times New Roman", Times, serif;
+    color: #e5e7eb;
+
+    display: flex;
+    gap: 16px;
+}
+
 section{
     max-width: 1000px;
     margin: 0 auto 32px;
 
-    background-color: #0f172a;
+    background-color: #0f1b2d;
     border: 1px solid #38bdf8;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
     border-radius: 14px;
     padding: 32px;
 
@@ -34,7 +43,14 @@ section{
     gap: 16px;
 }
 
+section:hover {
+    border-color: #38bdf8;
 
+    box-shadow:
+        0 0 0 1px rgba(47, 149, 192, 0.35),
+        0 10px 30px rgba(56, 189, 248, 0.12),
+        0 0 60px rgba(56, 189, 248, 0.08);
+}
 
 h2, h3{
     color: #38bdf8;
@@ -53,11 +69,16 @@ body{
 }
 
 a {
-  color: #38bdf8;
+    color: #38bdf8;
 }
 
 @media (max-width: 600px){
     section{
+        max-width: 380px;
         flex: 1 1 100%;
+    }
+    .contact-info{
+        flex-direction: column;
+        gap: 8px;
     }
 }
