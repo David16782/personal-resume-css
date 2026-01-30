@@ -1,3 +1,5 @@
+# Design Guideline
+
 - Colours
   * Primary text color - #e5e7eb for a dark mode look.
   * Background color - #0f172a dark navy for a less harsh dark mode.
