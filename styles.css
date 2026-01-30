@@ -2,6 +2,7 @@ header{
     display: flex;
     align-items: center;
     gap: 32px;
+    width: 100%;
     
     border-left: 5px solid #38bdf8;
     padding-left: 24px;
@@ -17,6 +18,7 @@ section{
     padding: 28px;
 
     display: flex;
+    flex: 1 1 calc(50% - 32px);
     flex-direction: column;
     gap: 16px;
 }
@@ -27,4 +29,14 @@ h1, h2, h3{
 
 body{
     font-family: "inter", "Times New Roman", Times, serif;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+@media (max-width: 600px){
+    section{
+        flex: 1 1 100%;
+    }
 }
