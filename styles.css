@@ -13,14 +13,17 @@ header{
 
 header h1{
     font-family: "JetBrains Mono", "Times New Roman", Times, serif;
+    font-size: 48px;
 }
 
 header p{
     font-family: "inter", "Times New Roman", Times, serif;
+    font-size: 28px;
 }
 
 .contact-info {
     font-family: "inter", "Times New Roman", Times, serif;
+    font-size: 18px;
     color: #e5e7eb;
 
     display: flex;
@@ -55,12 +58,14 @@ section:hover {
 h2, h3{
     color: #38bdf8;
     font-family: "JetBrains Mono", "Times New Roman", Times, serif;
+    font-size: 28px;
 }
 
 body{
     background-color: #0f172a;
     color: #e5e7eb;
     font-family: "inter", "Times New Roman", Times, serif;
+    font-size: 20px;
 
     display: flex;
     flex-wrap: wrap;
